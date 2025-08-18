@@ -1,0 +1,14 @@
+.submit {
+  background-color: #5bb85b;
+  border-radius: 0.25rem;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.text-styles {
+  color: red;
+  background: none;
+  border: none;
+}
