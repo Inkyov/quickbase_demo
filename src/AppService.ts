@@ -13,16 +13,11 @@ export type FormData = {
 
 export const buildItem = (formData: FormData, continents: string[]) => {
   if (
-    shouldAddDefaultValue(formData.defaultValue, formData.choices, continents)
+      shouldAddDefaultValue(formData.defaultValue, formData.choices, continents)
   ) {
-    const element = document.querySelector(
-      `.choice-item[data-key=${formData.defaultValue}]`,
-    );
-    element?.classList.add('selected');
-
     return {
       ...formData,
-      choices: [...formData.choices, formData.defaultValue],
+      choices: [...formData.choices, formData.defaultValue]
     };
   }
 
@@ -44,9 +39,9 @@ export const formIsValid = (formData: FormData) => {
 };
 
 const shouldAddDefaultValue = (
-  defaultValue: string,
-  choices: string[],
-  continents: string[],
+    defaultValue: string,
+    choices: string[],
+    continents: string[]
 ) => {
   return continents.includes(defaultValue) && !choices.includes(defaultValue);
 };
